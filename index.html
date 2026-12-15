@@ -34,10 +34,57 @@
         </ul>
       </nav>
     </div>
-    <!-- भाषा निवडण्यासाठी Google Translate बटण -->
-    <div style="text-align: center; padding: 8px 0 4px; border-top: 1px solid rgba(255,255,255,0.15); margin-top: 8px;">
-      <div id="google_translate_element" style="display: inline-block;"></div>
+        <!-- भाषा निवडण्यासाठी हायलाईट केलेले Google Translate बटण -->
+    <style>
+      .translate-highlight-bar {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        max-width: 95%;
+        background: rgba(255, 255, 255, 0.14);
+        border: 1.5px solid #facc15;
+        border-radius: 30px;
+        padding: 6px 14px;
+        margin: 10px auto 4px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+      }
+      .translate-label {
+        color: #facc15;
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 0.2px;
+      }
+      .goog-te-gadget-simple {
+        background-color: #ffffff !important;
+        border: 2px solid #ff6f00 !important;
+        border-radius: 20px !important;
+        padding: 4px 10px !important;
+        font-size: 0.88rem !important;
+        font-weight: 600 !important;
+        line-height: 1.4 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+      }
+      .goog-te-gadget-simple span,
+      .goog-te-gadget-simple a {
+        color: #1a237e !important;
+        text-decoration: none !important;
+        font-weight: 700 !important;
+      }
+      .goog-te-gadget-icon {
+        margin-right: 5px !important;
+      }
+    </style>
+
+    <div style="text-align: center; padding-top: 6px;">
+      <div class="translate-highlight-bar">
+        <span class="translate-label">🌐 भाषा बदला / Hindi • English:</span>
+        <div id="google_translate_element"></div>
+      </div>
     </div>
+
     <script type="text/javascript">
       function googleTranslateElementInit() {
         new google.translate.TranslateElement({
@@ -48,6 +95,7 @@
       }
     </script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
 
   </header>
 
