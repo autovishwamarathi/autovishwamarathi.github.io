@@ -21,7 +21,7 @@
 </head>
 <body>
 
-  <header>
+    <header>
     <div class="container header-inner">
       <a href="/" class="logo">ऑटो विश्व <span>मराठी</span></a>
       <nav>
@@ -34,35 +34,39 @@
         </ul>
       </nav>
     </div>
-        
-   <style>
-      .translate-highlight-bar {
-        display: inline-flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        max-width: 95%;
-        background: rgba(255, 255, 255, 0.14);
-        border: 1.5px solid #facc15;
-        border-radius: 30px;
-        padding: 6px 14px;
-        margin: 10px auto 4px;
-        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+
+    <style>
+      .avm-red-translate-box {
+        display: inline-flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        max-width: 94% !important;
+        background-color: rgba(239, 68, 68, 0.18) !important;
+        border: 2px solid #ef4444 !important;
+        border-radius: 14px !important;
+        padding: 10px 14px !important;
+        margin: 12px auto 6px !important;
+        box-shadow: 0 3px 10px rgba(239, 68, 68, 0.25) !important;
       }
-      .translate-label {
-        color: #facc15;
-        font-size: 0.9rem;
-        font-weight: 700;
-        letter-spacing: 0.2px;
+      .avm-red-badge {
+        background-color: #ef4444 !important;
+        color: #ffffff !important;
+        font-size: 0.92rem !important;
+        font-weight: 700 !important;
+        padding: 6px 14px !important;
+        border-radius: 6px !important;
+        letter-spacing: 0.2px !important;
+        display: inline-block !important;
       }
       .goog-te-gadget-simple {
         background-color: #ffffff !important;
-        border: 2px solid #ff6f00 !important;
-        border-radius: 20px !important;
+        border: 2px solid #ef4444 !important;
+        border-radius: 8px !important;
         padding: 4px 10px !important;
         font-size: 0.88rem !important;
-        font-weight: 600 !important;
+        font-weight: 700 !important;
         line-height: 1.4 !important;
         display: inline-flex !important;
         align-items: center !important;
@@ -78,9 +82,9 @@
       }
     </style>
 
-    <div style="text-align: center; padding-top: 6px;">
-      <div class="translate-highlight-bar">
-        <span class="translate-label">🌐 भाषा बदला / Hindi • English:</span>
+    <div style="text-align: center; padding-top: 4px;">
+      <div class="avm-red-translate-box">
+        <span class="avm-red-badge">🌐 भाषा बदला / Hindi • English</span>
         <div id="google_translate_element"></div>
       </div>
     </div>
@@ -95,7 +99,6 @@
       }
     </script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-
   </header>
 
   <main class="container">
