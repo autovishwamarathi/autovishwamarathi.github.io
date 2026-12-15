@@ -21,7 +21,8 @@
 </head>
 <body>
 
-    <header>
+    
+  <header>
     <div class="container header-inner">
       <a href="/" class="logo">ऑटो विश्व <span>मराठी</span></a>
       <nav>
@@ -36,34 +37,38 @@
     </div>
 
     <style>
-      .avm-red-translate-box {
+      .avm-clean-translate-box {
         display: inline-flex !important;
         flex-wrap: wrap !important;
         align-items: center !important;
         justify-content: center !important;
-        gap: 10px !important;
+        gap: 8px 10px !important;
         max-width: 94% !important;
-        background-color: rgba(239, 68, 68, 0.18) !important;
+        background-color: #ffffff !important;
         border: 2px solid #ef4444 !important;
-        border-radius: 14px !important;
-        padding: 10px 14px !important;
+        border-radius: 12px !important;
+        padding: 8px 14px !important;
         margin: 12px auto 6px !important;
-        box-shadow: 0 3px 10px rgba(239, 68, 68, 0.25) !important;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.30) !important;
+      }
+      .avm-globe-icon {
+        font-size: 1.15rem !important;
+        line-height: 1 !important;
       }
       .avm-red-badge {
         background-color: #ef4444 !important;
         color: #ffffff !important;
-        font-size: 0.92rem !important;
+        font-size: 0.88rem !important;
         font-weight: 700 !important;
-        padding: 6px 14px !important;
+        padding: 5px 12px !important;
         border-radius: 6px !important;
         letter-spacing: 0.2px !important;
         display: inline-block !important;
       }
       .goog-te-gadget-simple {
-        background-color: #ffffff !important;
-        border: 2px solid #ef4444 !important;
-        border-radius: 8px !important;
+        background-color: #f8fafc !important;
+        border: 1.5px solid #0f172a !important;
+        border-radius: 6px !important;
         padding: 4px 10px !important;
         font-size: 0.88rem !important;
         font-weight: 700 !important;
@@ -73,7 +78,7 @@
       }
       .goog-te-gadget-simple span,
       .goog-te-gadget-simple a {
-        color: #1a237e !important;
+        color: #0f172a !important;
         text-decoration: none !important;
         font-weight: 700 !important;
       }
@@ -82,9 +87,10 @@
       }
     </style>
 
-    <div style="text-align: center; padding-top: 4px;">
-      <div class="avm-red-translate-box">
-        <span class="avm-red-badge">🌐 भाषा बदला / Hindi • English</span>
+    <div style="text-align: center; padding-top: 2px;">
+      <div class="avm-clean-translate-box">
+        <span class="avm-globe-icon">🌐</span>
+        <span class="avm-red-badge">भाषा बदला • Hindi / English</span>
         <div id="google_translate_element"></div>
       </div>
     </div>
