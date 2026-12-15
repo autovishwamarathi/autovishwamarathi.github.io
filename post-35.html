@@ -157,6 +157,65 @@
         <a href="privacy.html">गोपनीयता धोरण</a>
         <a href="disclaimer.html">अस्वीकरण</a>
       </nav>
+        <style>
+          .avm-clean-translate-box {
+            display: inline-flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 8px 10px !important;
+            max-width: 96% !important;
+            background-color: #ffffff !important;
+            border: 2px solid #ef4444 !important;
+            border-radius: 12px !important;
+            padding: 7px 12px !important;
+            margin: 12px auto 4px !important;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12) !important;
+          }
+          .avm-globe-icon { font-size: 1.1rem !important; line-height: 1 !important; }
+          .avm-red-badge {
+            background-color: #ef4444 !important;
+            color: #ffffff !important;
+            font-size: 0.85rem !important;
+            font-weight: 700 !important;
+            padding: 5px 11px !important;
+            border-radius: 6px !important;
+            display: inline-block !important;
+          }
+          .goog-te-gadget-simple {
+            background-color: #f8fafc !important;
+            border: 1.5px solid #0f172a !important;
+            border-radius: 6px !important;
+            padding: 4px 9px !important;
+            font-size: 0.85rem !important;
+            font-weight: 700 !important;
+            display: inline-flex !important;
+            align-items: center !important;
+          }
+          .goog-te-gadget-simple span, .goog-te-gadget-simple a {
+            color: #0f172a !important;
+            text-decoration: none !important;
+            font-weight: 700 !important;
+          }
+        </style>
+        <div style="text-align: center;">
+          <div class="avm-clean-translate-box">
+            <span class="avm-globe-icon">🌐</span>
+            <span class="avm-red-badge">भाषा बदला • Hindi / English</span>
+            <div id="google_translate_element"></div>
+          </div>
+        </div>
+        <script type="text/javascript">
+          function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+              pageLanguage: 'mr',
+              includedLanguages: 'mr,hi,en,gu,kn,ta,te',
+              layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, 'google_translate_element');
+          }
+        </script>
+        <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
     </div>
   </header>
 
